@@ -1,0 +1,9 @@
+{
+  "name": "uups-counter",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@openzeppelin/contracts": "5.0.2",
+    "@openzeppelin/contracts-upgradeable": "5.0.2"
+  }
+}
